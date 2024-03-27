@@ -1,21 +1,26 @@
 # Welcome to the SWECC Website wiki!
 
-New to open source? Nervous about Git? Read our tutorial below! Feel free to message Shiina and discord to request tutorials. 
+New to open source? Nervous about Git? Read our tutorial below! Feel free to message Shiina on discord to request tutorials. 
 
-### How to start working on a GitHub issue:
-1. assign yourself to the issue to the issue on GitHub
-2. If you have any questions on the issue, ask the person who opened it or consult the team
-3. *Important!!* Create a new branch on the repository:
+# How to start working on a GitHub issue:
+1. assign yourself to the issue to the issue on GitHub.
+- You can do this on the top right under 'Assignees'. If you're working with multiple people, make sure to add everyone in your group.
+2. If you have any questions on the issue, ask the person who opened it or consult the officer team
+3. Fork the repository.
+- Under the repo, there is a 'Fork' button that will allow you to make a copy of our repo on your personal account.
+- This allows you to do whatever you want to the repo with no consequences.
+4. To start working, we recommend that you create branches instead of working on `main`. This allows for neater workflow and helps avoid merge conflicts on `main` when working with multiple people.
 ```
 git checkout -b "your-branch-name"
-// branch naming convention
-// issueNum-name-component-details
-// ex. 4-shiina-homepage-create-title-page
 ```
 - This command will create or otherwise switch over to the specified branch
-- make sure to follow the naming convention
-4. Add your commits and changes here
-5. make sure to merge main as you work on your branch
-6. After you are done working, create a pull request on GitHub to merge your branch into the main branch. The main branch will only contain code that is working and what we want to deploy
-7. At least one other person should look over your code and approve your pull request before you merge it into main
-8. Check that your code is working on the main branch, then delete your branch if done using
+- You can name your branch whatever you want but I recommend you keep it relevant to the issue you're working on so you don't get confused.
+5. Add your commits and changes to your branch
+6. If you are working with multiple people, make sure to merge `main` into your feature branch as you work.
+- Even if you are not working with other people, this can be a good habit to make sure you are keeping your branch up to date with `main`
+- You can resolve merge conflicts in your own branch by keeping your feature branch changes over main, then merge your branch to main so that the merge process is smooth.
+7. After you are done working, create a pull request on GitHub to merge your branch into the main branch.
+- The main branch should only contain code that is working and what we want to deploy
+- Never push unfinished or buggy code to `main`. `Main` is your one constantly working and up to date branch. Don't push anything to `main` unless you're done working!!
+8. At least one other person should look over your code and approve your pull request before you merge it into main if you are working in a group
+9. Check that your code is working on the main branch, then delete your branch if done using
