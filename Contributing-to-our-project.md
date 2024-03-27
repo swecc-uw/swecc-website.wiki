@@ -4,12 +4,12 @@ New to open source? Nervous about Git? Read our tutorial below! Feel free to mes
 
 # How to start working on a GitHub issue:
 **1. Assign yourself to the issue to the issue on GitHub.**
-- You can do this on the top right under 'Assignees'. If you're working with multiple people, make sure to add everyone in your group.
-**2. If you have any questions on the issue, ask the person who opened it or consult the officer team**
+- You can do this on the top right under 'Assignees'. If you're working with multiple people, make sure to add everyone in your group.\
+**2. If you have any questions on the issue, ask the person who opened it or consult the officer team**\
 **3. Fork the repository.**
 - Under the repo, there is a 'Fork' button that will allow you to make a copy of our repo on your personal account.
 - This allows you to do whatever you want to the repo with no consequences.
-**4. To start working, we recommend that you create branches instead of working on `main`.**
+**4. To start working, we recommend that you create branches instead of working on `main`.**\
 - This allows for neater workflow and helps avoid merge conflicts on `main` when working with multiple people.
 ```
 git checkout -b "your-branch-name"
