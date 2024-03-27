@@ -3,7 +3,7 @@
 New to open source? Nervous about Git? Read our tutorial below! Feel free to message Shiina on discord to request tutorials. 
 
 # How to start working on a GitHub issue:
-1. assign yourself to the issue to the issue on GitHub.
+**1. Assign yourself to the issue to the issue on GitHub.**
 - You can do this on the top right under 'Assignees'. If you're working with multiple people, make sure to add everyone in your group.
 2. If you have any questions on the issue, ask the person who opened it or consult the officer team
 3. Fork the repository.
