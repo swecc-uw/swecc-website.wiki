@@ -23,14 +23,17 @@ git checkout -b "your-branch-name"
 **5. Add your commits and changes to your branch**
 
 **6. If you are working with multiple people, make sure to merge `main` into your feature branch as you work.**
-- Even if you are not working with other people, this can be a good habit to make sure you are keeping your branch up to date with `main`
+- Even if you are not working with other people, this can be a good habit to make sure you are keeping your branch up to date with `main`.
 - You can resolve merge conflicts in your own branch by keeping your feature branch changes over main, then merge your branch to main so that the merge process is smooth.
 
 **7. After you are done working, create a pull request on GitHub to merge your branch into the main branch.**
-- The main branch should only contain code that is working and what we want to deploy
+- Make sure to follow the template and fill out all necessary sections!
+- The main branch should only contain code that is working and what we want to deploy.
 - Never push unfinished or buggy code to `main`. `Main` is your one constantly working and up to date branch. Don't push anything to `main` unless you're done working!!
 
 **8. At least one other person should look over your code and approve your pull request before you merge it into main if you are working in a group**
+- This means that submitting a pull request doesn't mean that your work is done; you may need to make some changes based on comments we make.
+- If you get comments, use this as an opportunity to grow and improve, not as a setback. ;)
 
 **9. Check that your code is working on the main branch, then delete your branch if done using**
 - If you think you're gonna come back to this branch then feel free to keep it. Cleaner git logs, code, and repos, will be easier to follow.
