@@ -1,6 +1,8 @@
 # Welcome to the SWECC Website wiki!
 
-New to open source? Nervous about Git? Read our tutorial below! Feel free to message Shiina on discord to request tutorials. 
+New to open source? Nervous about Git? Read our tutorial below! Feel free to message Shiina on discord to request tutorials.
+
+If you want an alternative to using Git in the terminal, try GitHub Desktop (doesn't need Git installed beforehand): [https://desktop.github.com/](https://desktop.github.com/)
 
 ## How to start working on a GitHub issue:
 **1. Assign yourself to the issue to the issue on GitHub.**
